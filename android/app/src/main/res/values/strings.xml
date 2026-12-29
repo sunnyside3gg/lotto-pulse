@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LottoPulse</string>
+    <string name="lotto_widget_label">LottoPulse Results</string>
+    <string name="lotto_widget_description">Track latest lottery winning numbers, jackpots, and ticket matches right on your home screen.</string>
+    <string name="widget_default_game_name">Powerball</string>
+    <string name="widget_default_region">US</string>
+    <string name="widget_default_jackpot">$412M</string>
+    <string name="widget_default_draw_date">Mon, Dec 21</string>
+    <string name="widget_default_next_draw">Wed, Dec 23 · 10:59 PM</string>
+    <string name="widget_default_bonus_label">PB</string>
+    <string name="widget_default_last_updated">Tap refresh to sync</string>
+    <string name="widget_default_ticket_matches">No active tickets</string>
+    <string name="widget_refresh_content_description">Refresh lottery results</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg_start">#0F172A</color>
+    <color name="widget_bg_end">#16213A</color>
+    <color name="widget_border">#2A3B56</color>
+    <color name="widget_divider">#334155</color>
+
+    <color name="widget_text_primary">#F8FAFC</color>
+    <color name="widget_text_secondary">#CBD5E1</color>
+    <color name="widget_text_muted">#94A3B8</color>
+    <color name="widget_text_subtle">#64748B</color>
+
+    <color name="widget_accent_default">#E53935</color>
+    <color name="widget_jackpot_amber">#FBBF24</color>
+
+    <color name="widget_ball_main_start">#FFFFFF</color>
+    <color name="widget_ball_main_end">#E2E8F0</color>
+    <color name="widget_ball_main_stroke">#CBD5E1</color>
+    <color name="widget_ball_main_text">#0F172A</color>
+
+    <color name="widget_ball_bonus_start">#FDE68A</color>
+    <color name="widget_ball_bonus_end">#F59E0B</color>
+    <color name="widget_ball_bonus_stroke">#D97706</color>
+    <color name="widget_ball_bonus_text">#0F172A</color>
+
+    <color name="widget_badge_bg">#1E293B</color>
+    <color name="widget_badge_stroke">#334155</color>
+    <color name="widget_badge_text">#CBD5E1</color>
+
+    <color name="widget_win_badge_bg">#0F2E25</color>
+    <color name="widget_win_badge_stroke">#10B981</color>
+    <color name="widget_win_badge_text">#34D399</color>
+
+    <color name="widget_refresh_bg">#1E293B</color>
+    <color name="widget_refresh_stroke">#334155</color>
+    <color name="widget_refresh_icon">#E2E8F0</color>
+</resources>
